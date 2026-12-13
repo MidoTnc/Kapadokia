@@ -953,18 +953,24 @@
    "src": "scrape",
    "agree": true,
    "note": "balloonstatus:cancelled, balloonstatus2:cancelled, epicturkey:cancelled"
+  },
+  "2026-12-13": {
+   "s": "cancelled",
+   "src": "scrape",
+   "agree": true,
+   "note": "balloonstatus:cancelled, balloonstatus2:cancelled, epicturkey:cancelled"
   }
  },
  "lastScrape": {
-  "at": "2026-12-12T17:42:53.764Z",
+  "at": "2026-12-13T16:59:51.634Z",
   "sitesRead": 3,
   "sitesTried": 3
  },
  "pending": [],
- "updated": "2026-12-12T17:42:54.088Z",
+ "updated": "2026-12-13T16:59:51.840Z",
  "counts": {
-  "total": 159,
-  "measured": 113,
+  "total": 160,
+  "measured": 114,
   "flew": 62
  }
 }
