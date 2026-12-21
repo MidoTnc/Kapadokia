@@ -1001,18 +1001,24 @@
    "src": "shm",
    "agree": true,
    "note": "SHM A/B/C 가능 0·불가 3 (2026-12-20T07:43)"
+  },
+  "2026-12-21": {
+   "s": "cancelled",
+   "src": "shm",
+   "agree": true,
+   "note": "SHM A/B/C 가능 0·불가 3 (2026-12-21T07:45)"
   }
  },
  "lastScrape": {
-  "at": "2026-12-20T15:10:48.763Z",
+  "at": "2026-12-21T10:03:40.357Z",
   "sitesRead": 3,
   "sitesTried": 3
  },
  "pending": [],
- "updated": "2026-12-20T15:10:48.998Z",
+ "updated": "2026-12-21T10:03:40.674Z",
  "counts": {
-  "total": 167,
-  "measured": 121,
+  "total": 168,
+  "measured": 122,
   "flew": 62
  }
 }
