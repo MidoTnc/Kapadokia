@@ -1019,18 +1019,24 @@
    "src": "shm",
    "agree": true,
    "note": "SHM A/B/C 가능 0·불가 3 (2026-12-23T06:19)"
+  },
+  "2026-12-24": {
+   "s": "flew",
+   "src": "scrape",
+   "agree": true,
+   "note": "balloonstatus:flew, balloonstatus2:flew, epicturkey:flew"
   }
  },
  "lastScrape": {
-  "at": "2026-12-23T19:26:55.548Z",
+  "at": "2026-12-24T09:49:46.491Z",
   "sitesRead": 3,
   "sitesTried": 3
  },
  "pending": [],
- "updated": "2026-12-23T19:26:55.734Z",
+ "updated": "2026-12-24T09:49:46.806Z",
  "counts": {
-  "total": 170,
-  "measured": 124,
-  "flew": 62
+  "total": 171,
+  "measured": 125,
+  "flew": 63
  }
 }
