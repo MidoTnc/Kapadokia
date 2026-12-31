@@ -1061,18 +1061,24 @@
    "src": "scrape",
    "agree": true,
    "note": "balloonstatus:cancelled, balloonstatus2:cancelled, epicturkey:cancelled"
+  },
+  "2026-12-31": {
+   "s": "cancelled",
+   "src": "shm",
+   "agree": true,
+   "note": "SHM A/B/C 가능 0·불가 3 (2026-12-31T07:46)"
   }
  },
  "lastScrape": {
-  "at": "2026-12-30T20:01:45.563Z",
+  "at": "2026-12-31T10:10:41.420Z",
   "sitesRead": 3,
   "sitesTried": 3
  },
  "pending": [],
- "updated": "2026-12-30T20:01:46.010Z",
+ "updated": "2026-12-31T10:10:41.530Z",
  "counts": {
-  "total": 177,
-  "measured": 131,
+  "total": 178,
+  "measured": 132,
   "flew": 64
  }
 }
