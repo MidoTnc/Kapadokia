@@ -1070,12 +1070,12 @@
   }
  },
  "lastScrape": {
-  "at": "2026-12-31T10:10:41.420Z",
+  "at": "2026-12-31T20:23:59.726Z",
   "sitesRead": 3,
   "sitesTried": 3
  },
  "pending": [],
- "updated": "2026-12-31T10:10:41.530Z",
+ "updated": "2026-12-31T20:23:59.982Z",
  "counts": {
   "total": 178,
   "measured": 132,
